@@ -1,0 +1,47 @@
+.cards__text-header {
+    padding: 259px 0px 0px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cards__text-header::after {
+    content: "";
+    border: #242424 solid 2px;
+    width: 144px;
+    height: 0px;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+
+
+.cards__text2-p {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 62px 0px 20px;
+}
+
+
+
+
+.cards__text2-p2 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #6C6C6C;
+
+}

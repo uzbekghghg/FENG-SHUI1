@@ -1,0 +1,450 @@
+.main__shop-header {
+    margin-top: 1065px;
+    display: flex;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    gap: 10px;
+    align-items: center;
+    
+}
+
+.body {
+    max-width: 1140px;
+
+}
+
+.container {
+    padding: 0px 108px;
+}
+
+.main__shop-header::after {
+    content: "";
+    width: 144px;
+    border: #242424 solid 2px;
+}
+
+
+.text {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: block;
+    width: 696px;
+    margin-top: 40px;
+}
+
+.main__shop {
+    position: relative;
+
+}
+
+.text__2 {
+    font-weight: 400;
+    font-size: 16px;
+    color: #6C6C6C;
+    line-height: 100%;
+    letter-spacing: 0%;
+    max-width: 1704px;
+    height: 36;
+    top: 1299px;
+    left: 108px;
+    margin-top: 40px;
+    opacity: 1;
+
+}
+
+.gallery-img {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 400px;
+    gap: 24px;
+
+}
+
+
+.gallery-img2 {
+    width: 840px;
+    height: 824px;
+    position: absolute;
+    top: 0px;
+    display: flex;
+    width: 500px;
+    height: 598px;
+    left: 630px;
+
+
+
+
+}
+
+
+
+.gallery__grid {
+    margin-top: 64px;
+    position: relative;
+}
+
+
+
+
+.gallery__grid-grid {
+    height: 400px;
+}
+
+
+.gallery__position1-bl {
+    background: #242424;
+    color: #F9F8F4;
+    width: 120px;
+    height: 60px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 297px;
+    left: 24px;
+}
+
+.gallery__position2 {}
+
+
+
+
+.gallery__position1-bl2 {}
+
+.gallery__position1-text {
+    width: 221px;
+    height: 27px;
+    top: 448px;
+    left: 24px;
+    position: absolute;
+    color: #F9F8F4;
+}
+
+.container {}
+
+
+
+
+
+
+
+
+
+
+.gallery__position-bl3 {
+    position: absolute;
+    top: 473px;
+    left: 24px;
+    color: #F9F8F4;
+}
+
+
+.gallery__position-price {
+    position: absolute;
+    top: 60px;
+
+
+}
+
+.gallery__position1-text4 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+
+
+
+
+
+
+.gallery__position1-bl {
+    background: #242424;
+    color: #F9F8F4;
+    width: 120px;
+    height: 60px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 297px;
+    left: 24px;
+}
+.gallery__position1-text {
+    width: 221px;
+    height: 27px;
+    top: 448px;
+    left: 24px;
+    position: absolute;
+    color: #F9F8F4;
+}
+
+.gallery__position-bl3 {
+    position: absolute;
+    top: 473px;
+    left: 24px;
+    color: #F9F8F4;
+}
+
+
+.gallery__position-price {
+    position: absolute;
+    top: 60px;
+
+
+}
+
+.gallery__position1-text4 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+.gallery__position1-bl3 {
+    background: #242424;
+    color: #F9F8F4;
+    width: 120px;
+    height: 60px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 297px;
+    left: 24px;
+}
+
+.gallery__position1-text3 {
+    width: 221px;
+    height: 27px;
+    top: 448px;
+    left: 24px;
+    position: absolute;
+    color: #F9F8F4;
+}
+
+.gallery__position-bl33 {
+    position: absolute;
+    top: 473px;
+    left: 24px;
+    color: #F9F8F4;
+}
+
+
+.gallery__position-price3 {
+    position: absolute;
+    top: 60px;
+
+
+}
+
+.gallery__position1-text3 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+
+
+
+.gallery__position1-bl3 {
+    background: #242424;
+    color: #F9F8F4;
+    width: 120px;
+    height: 60px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 297px;
+    left: 24px;
+}
+
+
+.gallery__position1-text3 {
+    width: 221px;
+    height: 27px;
+    top: 448px;
+    left: 24px;
+    position: absolute;
+    color: #F9F8F4;
+}
+
+
+
+.gallery__position-bl33 {
+    position: absolute;
+    top: 473px;
+    left: 24px;
+    color: #F9F8F4;
+}
+
+
+.gallery__position-price3 {
+    position: absolute;
+    top: 60px;
+
+
+}
+
+
+
+
+
+.gallery__position-23_dis {
+    background: #242424;
+    width: 120px;
+    height: 60px;
+    position: absolute;
+    top: 0px;
+    color: #F9F8F4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 623px;
+    left: 24px;
+}
+
+.gallery__position-23-head {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    color: #F9F8F4;
+    top: 720px;
+    left: 24px;
+}
+
+
+
+.gallery__position-23-head2 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    color: #F9F8F4;
+    top: 760px;
+    left: 24px;
+}
+
+
+
+.gallery__position-23-head3 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    color: #F9F8F4;
+    top: 780px;
+    left: 24px;
+}
+
+
+
+
+
+
+.gallery__position-23-head5-price {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    top: 815px;
+    left: 24px;
+    color: #F9F8F4;
+
+}
+
+
+
+
+
+.gallery__position-png3 {
+    background: #242424;
+    color: #F9F8F4;
+    width: 120px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 300px;
+    left: 650px;
+}
+
+
+.gallery__position-com_text {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    top: 690px;
+    left: 670px;
+    color: #F9F8F4;
+
+
+}
+
+
+.gallery__position-com2 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    top: 740px;
+    left: 670px;
+    color: #F9F8F4;
+}
+
+
+
+
+
+.gallery__position-com5 {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    position: absolute;
+    width: 182px;
+    height: 27px;
+    top: 90px;
+
+}

@@ -1,0 +1,102 @@
+.header {
+    border: 1px solid #242424;
+    height: 75px;
+
+}
+
+.list {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 120px;
+    margin-top: 24px;
+    font-size: 24px
+}
+
+.Element__list {
+    transition: 0.3s;
+}
+
+.Element__list:hover {
+    color: grey;
+
+}
+
+.search {
+    display: flex;
+    gap: 60px;
+    margin-top: 24px;
+}
+
+.header__nav-div {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.header__logo-logo {
+    margin-top: 24px;
+    font-size: 24px
+}
+
+.bg {
+    background-image: url("../img/bg.png");
+    background-size: cover;
+    background-position:;
+    background-repeat: no-repeat;
+    max-width: 1400%;
+    margin-top: 23px;
+    width: 100%;
+    height: 950px;
+    
+}
+
+.bg__text-h3 {
+    position: absolute;
+    top: 270px;
+    left: 108px;
+    color: #EEEEEE;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 74px;
+    line-height: 100%;
+    text-transform: uppercase;
+}
+
+.bg__text-p {
+    position: absolute;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #EEEEEE;
+    top: 390px;
+    left: 108px;
+    display: block;
+    width: 984px;
+
+}
+
+.btn {
+    border: 2px solid #EEEEEE;
+    width: 264px;
+    height: 80px;
+    background: none;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    position: absolute;
+    bottom: 350px;
+    left: 108px;
+    transition: 0.3s;
+    color: #EEEEEE;
+
+}
+
+.btn:hover {
+    background: #242424;
+}
+
+.btn__btn{
+    position: relative;
+}
